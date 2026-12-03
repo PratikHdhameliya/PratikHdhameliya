@@ -1,7 +1,7 @@
 <h1 align="center">Hi , Myself Pratik Dhameliya <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 <p align="center">
-   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=data+scientist;Problem+Solving;DS%20|%20Algorithms%20|%20OOPS%20;Specialist%20on%20Codewars;5%20Kyu%20on%20Codewars;Always%20learning%20new%20things&size=30&color=5FF729&center=true&width=500&height=50"></a> 
+   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=data+scientist;Problem+Solving;DS%20|%20Algorithms%20|%20OOPS%20;Always%20learning%20new%20things&size=30&color=5FF729&center=true&width=500&height=50"></a> 
 	
 	
 </p>
@@ -24,7 +24,7 @@
 - :nerd_face: `Eager to learn new things`
 <br></br>
 ##  Github Stats
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=PratikHdhameliya&show_icons=true&theme=vuw&hide=prs,contribs)
+![Pratik's GitHub stats](https://github-readme-stats.vercel.app/api?username=PratikHdhameliya&show_icons=true&theme=vuw&hide=prs,contribs)
 
 ## 🔥 Streak Stats
 <p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=PratikHdhameliya&theme=algolia" alt="PratikHdhameliya"/></p>
